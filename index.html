@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nguyen Bao Ngoc Profile</title>
+  <meta charset="utf-8">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f4f4;
+      color: #3b2a1a;
+    }
+
+    /* 🔥 BANNER */
+    .banner {
+      height: 250px;
+      background: linear-gradient(135deg, #1a2a44, #6b4f2b);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .banner h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    /* CONTAINER */
+    .container {
+      width: 700px;
+      margin: -80px auto 40px; /* pull up under banner */
+    }
+
+    /* CARD */
+    .card-white {
+      background: white;
+      padding: 30px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      border-left: 6px solid #1a2a44;
+      transition: 0.3s;
+    }
+
+    .card-white:hover {
+      transform: translateY(-6px);
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    /* IMAGE */
+    .img-circle {
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border: 5px solid white;
+      margin-top: -100px; /* overlap effect */
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      color: #1a2a44;
+    }
+
+    /* BUTTON */
+    .btn-blue {
+      background-color: #1a2a44;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 15px;
+    }
+
+    .btn-blue:hover {
+      background-color: #0f1a2d;
+    }
+
+    /* LIST */
+    .list-inline {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .list-inline > li {
+      display: inline;
+      padding: 0 15px;
+    }
+
+    a {
+      color: #6b4f2b;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #1a2a44;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🔥 TOP BANNER -->
+  <div class="banner">
+    <h1>Hello, I'm Ngoc 👋</h1>
+  </div>
+
+  <div class="container">
+
+    <!-- INTRO CARD -->
+    <div class="card-white text-center">
+
+      <!-- ✅ YOUR IMAGE HERE -->
+      <img src="ngoc.jpg" alt="Ngoc profile picture" class="img-circle">
+
+      <p>
+        I love cooking 🍳 and building relationships with people around the world 🌍.
+      </p>
+
+      <a href="#" class="btn-blue">Discover my world</a>
+    </div>
+
+    <!-- PASSION -->
+    <div class="card-white">
+      <h2>📊 Passion</h2>
+      <p>
+        I am passionate about data and mathematics. I enjoy solving problems and understanding patterns.
+      </p>
+    </div>
+
+    <!-- INTEREST -->
+    <div class="card-white">
+      <h2>🍲 Interests</h2>
+      <p>
+        Cooking is one of my favorite hobbies. I also love connecting with people from different cultures.
+      </p>
+    </div>
+
+    <!-- GOALS -->
+    <div class="card-white">
+      <h2>🚀 Goals</h2>
+      <p>
+        I aim to grow in the field of data science and use my skills to make meaningful impact.
+      </p>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="card-white text-center">
+      <h2>Follow me</h2>
+      <ul class="list-inline">
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+</body>
+</html>
